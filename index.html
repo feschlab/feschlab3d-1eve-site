@@ -28,8 +28,9 @@
     max-height: calc(100% - 24px); display: flex; flex-direction: column; overflow-y: auto;
     background: rgba(20,18,16,.88); border: 1px solid rgba(255,255,255,.14);
     border-radius: 10px; padding: 10px 12px; }
+  /* overflow-wrap : le nom d'un partenaire peut être un seul mot long comme la séquence d'un ADN. */
   .sec { font-size: 11px; letter-spacing: .08em; text-transform: uppercase;
-    color: #cfc7bb; margin: 10px 0 6px; }
+    color: #cfc7bb; margin: 10px 0 6px; overflow-wrap: anywhere; }
   .sec:first-child { margin-top: 2px; }
   label.row { display: flex; align-items: center; gap: 8px; font-size: 13px;
     padding: 3px 0; cursor: pointer; color: #e6ded2; }
@@ -88,7 +89,7 @@
     <label class="row"><input type="checkbox" id="residues" checked>
       Afficher les résidus de la poche</label>
     <div class="rowslider">
-      <label for="radius">Périmètre : <b id="radiusVal">4.5</b> Å</label>
+      <label for="radius">Périmètre : <b id="radiusVal">4,5</b> Å</label>
       <input type="range" id="radius" min="3" max="12" step="0.5" value="4.5">
     </div>
     <div class="hint" id="resCount"></div>
@@ -182,7 +183,7 @@
   });
 })();
 </script>
-<script type="application/json" id="donnees">{"modele": "model.glb", "spec": {"active": true, "ligand": "E20", "pocket_residues": 19, "cutoff": 4.5, "rayon_du_voisinage": 12.5, "cote_de_la_cavite": [-0.4168, -0.1852, 0.8899], "parts": ["ghost", "ligand", "residues", "ligandesp", "pocketesp", "interpi", "interpication", "interhydrophobic"], "residues": [{"part": "res0", "chain": "A", "seq": 66, "icode": "", "aa": "ASN", "dist": 12.53}, {"part": "res1", "chain": "A", "seq": 67, "icode": "", "aa": "CYS", "dist": 12.89}, {"part": "res2", "chain": "A", "seq": 69, "icode": "", "aa": "GLN", "dist": 8.09}, {"part": "res3", "chain": "A", "seq": 70, "icode": "", "aa": "TYR", "dist": 4.04}, {"part": "res4", "chain": "A", "seq": 71, "icode": "", "aa": "VAL", "dist": 7.89}, {"part": "res5", "chain": "A", "seq": 72, "icode": "", "aa": "ASP", "dist": 4.04}, {"part": "res6", "chain": "A", "seq": 73, "icode": "", "aa": "GLU", "dist": 8.3}, {"part": "res7", "chain": "A", "seq": 74, "icode": "", "aa": "GLN", "dist": 6.41}, {"part": "res8", "chain": "A", "seq": 75, "icode": "", "aa": "PHE", "dist": 7.82}, {"part": "res9", "chain": "A", "seq": 76, "icode": "", "aa": "PRO", "dist": 12.1}, {"part": "res10", "chain": "A", "seq": 78, "icode": "", "aa": "PHE", "dist": 9.64}, {"part": "res11", "chain": "A", "seq": 79, "icode": "", "aa": "SER", "dist": 8.89}, {"part": "res12", "chain": "A", "seq": 80, "icode": "", "aa": "GLY", "dist": 5.99}, {"part": "res13", "chain": "A", "seq": 81, "icode": "", "aa": "SER", "dist": 5.7}, {"part": "res14", "chain": "A", "seq": 82, "icode": "", "aa": "GLU", "dist": 7.7}, {"part": "res15", "chain": "A", "seq": 83, "icode": "", "aa": "MET", "dist": 7.13}, {"part": "res16", "chain": "A", "seq": 84, "icode": "", "aa": "TRP", "dist": 3.57}, {"part": "res17", "chain": "A", "seq": 85, "icode": "", "aa": "ASN", "dist": 6.88}, {"part": "res18", "chain": "A", "seq": 86, "icode": "", "aa": "PRO", "dist": 9.38}, {"part": "res19", "chain": "A", "seq": 87, "icode": "", "aa": "ASN", "dist": 11.78}, {"part": "res20", "chain": "A", "seq": 114, "icode": "", "aa": "TRP", "dist": 7.26}, {"part": "res21", "chain": "A", "seq": 115, "icode": "", "aa": "ILE", "dist": 8.37}, {"part": "res22", "chain": "A", "seq": 116, "icode": "", "aa": "TYR", "dist": 6.38}, {"part": "res23", "chain": "A", "seq": 117, "icode": "", "aa": "GLY", "dist": 4.07}, {"part": "res24", "chain": "A", "seq": 118, "icode": "", "aa": "GLY", "dist": 3.86}, {"part": "res25", "chain": "A", "seq": 119, "icode": "", "aa": "GLY", "dist": 5.86}, {"part": "res26", "chain": "A", "seq": 120, "icode": "", "aa": "PHE", "dist": 8.22}, {"part": "res27", "chain": "A", "seq": 121, "icode": "", "aa": "TYR", "dist": 3.3}, {"part": "res28", "chain": "A", "seq": 122, "icode": "", "aa": "SER", "dist": 5.7}, {"part": "res29", "chain": "A", "seq": 123, "icode": "", "aa": "GLY", "dist": 6.11}, {"part": "res30", "chain": "A", "seq": 124, "icode": "", "aa": "SER", "dist": 7.34}, {"part": "res31", "chain": "A", "seq": 125, "icode": "", "aa": "SER", "dist": 10.04}, {"part": "res32", "chain": "A", "seq": 126, "icode": "", "aa": "THR", "dist": 11.43}, {"part": "res33", "chain": "A", "seq": 127, "icode": "", "aa": "LEU", "dist": 6.14}, {"part": "res34", "chain": "A", "seq": 128, "icode": "", "aa": "ASP", "dist": 11.19}, {"part": "res35", "chain": "A", "seq": 129, "icode": "", "aa": "VAL", "dist": 7.96}, {"part": "res36", "chain": "A", "seq": 130, "icode": "", "aa": "TYR", "dist": 4.32}, {"part": "res37", "chain": "A", "seq": 146, "icode": "", "aa": "LEU", "dist": 12.59}, {"part": "res38", "chain": "A", "seq": 147, "icode": "", "aa": "SER", "dist": 13.28}, {"part": "res39", "chain": "A", "seq": 148, "icode": "", "aa": "TYR", "dist": 8.57}, {"part": "res40", "chain": "A", "seq": 150, "icode": "", "aa": "VAL", "dist": 9.89}, {"part": "res41", "chain": "A", "seq": 151, "icode": "", "aa": "GLY", "dist": 12.35}, {"part": "res42", "chain": "A", "seq": 155, "icode": "", "aa": "PHE", "dist": 13.29}, {"part": "res43", "chain": "A", "seq": 173, "icode": "", "aa": "GLN", "dist": 12.81}, {"part": "res44", "chain": "A", "seq": 197, "icode": "", "aa": "PHE", "dist": 11.61}, {"part": "res45", "chain": "A", "seq": 198, "icode": "", "aa": "GLY", "dist": 8.6}, {"part": "res46", "chain": "A", "seq": 199, "icode": "", "aa": "GLU", "dist": 3.1}, {"part": "res47", "chain": "A", "seq": 200, "icode": "", "aa": "SER", "dist": 4.69}, {"part": "res48", "chain": "A", "seq": 201, "icode": "", "aa": "ALA", "dist": 6.34}, {"part": "res49", "chain": "A", "seq": 202, "icode": "", "aa": "GLY", "dist": 7.41}, {"part": "res50", "chain": "A", "seq": 203, "icode": "", "aa": "GLY", "dist": 8.92}, {"part": "res51", "chain": "A", "seq": 204, "icode": "", "aa": "ALA", "dist": 10.66}, {"part": "res52", "chain": "A", "seq": 205, "icode": "", "aa": "SER", "dist": 11.44}, {"part": "res53", "chain": "A", "seq": 206, "icode": "", "aa": "VAL", "dist": 12.96}, {"part": "res54", "chain": "A", "seq": 223, "icode": "", "aa": "ILE", "dist": 13.11}, {"part": "res55", "chain": "A", "seq": 224, "icode": "", "aa": "LEU", "dist": 11.97}, {"part": "res56", "chain": "A", "seq": 225, "icode": "", "aa": "GLN", "dist": 8.15}, {"part": "res57", "chain": "A", "seq": 226, "icode": "", "aa": "SER", "dist": 7.6}, {"part": "res58", "chain": "A", "seq": 227, "icode": "", "aa": "GLY", "dist": 9.81}, {"part": "res59", "chain": "A", "seq": 228, "icode": "", "aa": "SER", "dist": 12.13}, {"part": "res60", "chain": "A", "seq": 231, "icode": "", "aa": "CYS", "dist": 12.5}, {"part": "res61", "chain": "A", "seq": 232, "icode": "", "aa": "PRO", "dist": 11.75}, {"part": "res62", "chain": "A", "seq": 233, "icode": "", "aa": "TRP", "dist": 8.44}, {"part": "res63", "chain": "A", "seq": 234, "icode": "", "aa": "ALA", "dist": 11.39}, {"part": "res64", "chain": "A", "seq": 236, "icode": "", "aa": "VAL", "dist": 12.95}, {"part": "res65", "chain": "A", "seq": 240, "icode": "", "aa": "GLU", "dist": 12.52}, {"part": "res66", "chain": "A", "seq": 243, "icode": "", "aa": "ARG", "dist": 12.52}, {"part": "res67", "chain": "A", "seq": 244, "icode": "", "aa": "ARG", "dist": 9.67}, {"part": "res68", "chain": "A", "seq": 248, "icode": "", "aa": "LEU", "dist": 12.59}, {"part": "res69", "chain": "A", "seq": 251, "icode": "", "aa": "ASN", "dist": 12.11}, {"part": "res70", "chain": "A", "seq": 272, "icode": "", "aa": "GLN", "dist": 11.4}, {"part": "res71", "chain": "A", "seq": 273, "icode": "", "aa": "GLU", "dist": 13.11}, {"part": "res72", "chain": "A", "seq": 274, "icode": "", "aa": "LEU", "dist": 10.91}, {"part": "res73", "chain": "A", "seq": 275, "icode": "", "aa": "ILE", "dist": 8.1}, {"part": "res74", "chain": "A", "seq": 276, "icode": "", "aa": "ASP", "dist": 8.19}, {"part": "res75", "chain": "A", "seq": 277, "icode": "", "aa": "VAL", "dist": 8.81}, {"part": "res76", "chain": "A", "seq": 278, "icode": "", "aa": "GLU", "dist": 7.44}, {"part": "res77", "chain": "A", "seq": 279, "icode": "", "aa": "TRP", "dist": 3.27}, {"part": "res78", "chain": "A", "seq": 280, "icode": "", "aa": "ASN", "dist": 7.26}, {"part": "res79", "chain": "A", "seq": 281, "icode": "", "aa": "VAL", "dist": 9.21}, {"part": "res80", "chain": "A", "seq": 282, "icode": "", "aa": "LEU", "dist": 3.67}, {"part": "res81", "chain": "A", "seq": 283, "icode": "", "aa": "PRO", "dist": 9.29}, {"part": "res82", "chain": "A", "seq": 284, "icode": "", "aa": "PHE", "dist": 6.85}, {"part": "res83", "chain": "A", "seq": 285, "icode": "", "aa": "ASP", "dist": 7.15}, {"part": "res84", "chain": "A", "seq": 286, "icode": "", "aa": "SER", "dist": 3.85}, {"part": "res85", "chain": "A", "seq": 287, "icode": "", "aa": "ILE", "dist": 5.17}, {"part": "res86", "chain": "A", "seq": 288, "icode": "", "aa": "PHE", "dist": 4.0}, {"part": "res87", "chain": "A", "seq": 289, "icode": "", "aa": "ARG", "dist": 3.9}, {"part": "res88", "chain": "A", "seq": 290, "icode": "", "aa": "PHE", "dist": 3.5}, {"part": "res89", "chain": "A", "seq": 291, "icode": "", "aa": "SER", "dist": 7.19}, {"part": "res90", "chain": "A", "seq": 292, "icode": "", "aa": "PHE", "dist": 10.29}, {"part": "res91", "chain": "A", "seq": 293, "icode": "", "aa": "VAL", "dist": 10.63}, {"part": "res92", "chain": "A", "seq": 322, "icode": "", "aa": "GLY", "dist": 12.07}, {"part": "res93", "chain": "A", "seq": 323, "icode": "", "aa": "VAL", "dist": 12.06}, {"part": "res94", "chain": "A", "seq": 324, "icode": "", "aa": "ASN", "dist": 8.23}, {"part": "res95", "chain": "A", "seq": 325, "icode": "", "aa": "LYS", "dist": 12.87}, {"part": "res96", "chain": "A", "seq": 326, "icode": "", "aa": "ASP", "dist": 9.71}, {"part": "res97", "chain": "A", "seq": 327, "icode": "", "aa": "GLU", "dist": 7.37}, {"part": "res98", "chain": "A", "seq": 328, "icode": "", "aa": "GLY", "dist": 7.87}, {"part": "res99", "chain": "A", "seq": 329, "icode": "", "aa": "SER", "dist": 7.5}, {"part": "res100", "chain": "A", "seq": 330, "icode": "", "aa": "PHE", "dist": 3.51}, {"part": "res101", "chain": "A", "seq": 331, "icode": "", "aa": "PHE", "dist": 3.15}, {"part": "res102", "chain": "A", "seq": 332, "icode": "", "aa": "LEU", "dist": 6.91}, {"part": "res103", "chain": "A", "seq": 333, "icode": "", "aa": "LEU", "dist": 6.99}, {"part": "res104", "chain": "A", "seq": 334, "icode": "", "aa": "TYR", "dist": 3.79}, {"part": "res105", "chain": "A", "seq": 335, "icode": "", "aa": "GLY", "dist": 6.64}, {"part": "res106", "chain": "A", "seq": 336, "icode": "", "aa": "ALA", "dist": 8.83}, {"part": "res107", "chain": "A", "seq": 337, "icode": "", "aa": "PRO", "dist": 11.7}, {"part": "res108", "chain": "A", "seq": 339, "icode": "", "aa": "PHE", "dist": 11.35}, {"part": "res109", "chain": "A", "seq": 340, "icode": "", "aa": "SER", "dist": 12.66}, {"part": "res110", "chain": "A", "seq": 341, "icode": "", "aa": "LYS", "dist": 11.13}, {"part": "res111", "chain": "A", "seq": 354, "icode": "", "aa": "SER", "dist": 12.69}, {"part": "res112", "chain": "A", "seq": 355, "icode": "", "aa": "GLY", "dist": 12.18}, {"part": "res113", "chain": "A", "seq": 357, "icode": "", "aa": "LYS", "dist": 11.61}, {"part": "res114", "chain": "A", "seq": 358, "icode": "", "aa": "LEU", "dist": 8.59}, {"part": "res115", "chain": "A", "seq": 359, "icode": "", "aa": "SER", "dist": 10.53}, {"part": "res116", "chain": "A", "seq": 360, "icode": "", "aa": "VAL", "dist": 12.07}, {"part": "res117", "chain": "A", "seq": 361, "icode": "", "aa": "PRO", "dist": 9.98}, {"part": "res118", "chain": "A", "seq": 391, "icode": "", "aa": "LEU", "dist": 12.75}, {"part": "res119", "chain": "A", "seq": 392, "icode": "", "aa": "ASP", "dist": 11.58}, {"part": "res120", "chain": "A", "seq": 395, "icode": "", "aa": "VAL", "dist": 8.21}, {"part": "res121", "chain": "A", "seq": 396, "icode": "", "aa": "GLY", "dist": 11.53}, {"part": "res122", "chain": "A", "seq": 398, "icode": "", "aa": "HIS", "dist": 11.93}, {"part": "res123", "chain": "A", "seq": 399, "icode": "", "aa": "ASN", "dist": 8.86}, {"part": "res124", "chain": "A", "seq": 400, "icode": "", "aa": "VAL", "dist": 9.54}, {"part": "res125", "chain": "A", "seq": 421, "icode": "", "aa": "TYR", "dist": 11.63}, {"part": "res126", "chain": "A", "seq": 423, "icode": "", "aa": "PHE", "dist": 12.09}, {"part": "res127", "chain": "A", "seq": 430, "icode": "", "aa": "LEU", "dist": 10.52}, {"part": "res128", "chain": "A", "seq": 431, "icode": "", "aa": "VAL", "dist": 11.41}, {"part": "res129", "chain": "A", "seq": 432, "icode": "", "aa": "TRP", "dist": 6.34}, {"part": "res130", "chain": "A", "seq": 433, "icode": "", "aa": "PRO", "dist": 12.25}, {"part": "res131", "chain": "A", "seq": 435, "icode": "", "aa": "TRP", "dist": 10.8}, {"part": "res132", "chain": "A", "seq": 436, "icode": "", "aa": "MET", "dist": 7.78}, {"part": "res133", "chain": "A", "seq": 437, "icode": "", "aa": "GLY", "dist": 12.1}, {"part": "res134", "chain": "A", "seq": 438, "icode": "", "aa": "VAL", "dist": 10.42}, {"part": "res135", "chain": "A", "seq": 439, "icode": "", "aa": "ILE", "dist": 6.75}, {"part": "res136", "chain": "A", "seq": 440, "icode": "", "aa": "HIS", "dist": 3.7}, {"part": "res137", "chain": "A", "seq": 441, "icode": "", "aa": "GLY", "dist": 4.19}, {"part": "res138", "chain": "A", "seq": 442, "icode": "", "aa": "TYR", "dist": 6.04}, {"part": "res139", "chain": "A", "seq": 443, "icode": "", "aa": "GLU", "dist": 7.26}, {"part": "res140", "chain": "A", "seq": 444, "icode": "", "aa": "ILE", "dist": 4.98}, {"part": "res141", "chain": "A", "seq": 445, "icode": "", "aa": "GLU", "dist": 9.82}, {"part": "res142", "chain": "A", "seq": 446, "icode": "", "aa": "PHE", "dist": 12.29}, {"part": "res143", "chain": "A", "seq": 447, "icode": "", "aa": "VAL", "dist": 12.13}, {"part": "res144", "chain": "A", "seq": 448, "icode": "", "aa": "PHE", "dist": 10.58}], "partners": [], "labels": [{"part": "res16", "chain": "A", "seq": 84, "icode": "", "aa": "TRP", "name": "Trp 84", "pos": [-0.12, 72.702, 64.142]}, {"part": "res77", "chain": "A", "seq": 279, "icode": "", "aa": "TRP", "name": "Trp 279", "pos": [-4.158, 55.604, 70.665]}, {"part": "res100", "chain": "A", "seq": 330, "icode": "", "aa": "PHE", "name": "Phe 330", "pos": [9.385, 66.885, 69.715]}, {"part": "res101", "chain": "A", "seq": 331, "icode": "", "aa": "PHE", "name": "Phe 331", "pos": [8.565, 63.248, 70.475]}, {"part": "res104", "chain": "A", "seq": 334, "icode": "", "aa": "TYR", "name": "Tyr 334", "pos": [5.496, 64.337, 74.512]}], "interactions": [{"type": "pi", "a": [1.2475, 61.38433333333334, 70.75866666666666], "b": [-1.9193333333333331, 59.370000000000005, 69.07016666666667], "part": "res77", "porteur": "ligand", "dist": 3.27}, {"type": "pi", "a": [4.173666666666667, 68.63516666666668, 62.58633333333333], "b": [4.181, 72.51633333333334, 62.52349999999999], "part": "res16", "porteur": "ligand", "dist": 3.57}, {"type": "pication", "a": [3.854, 67.635, 66.237], "b": [7.018833333333333, 69.38516666666668, 68.083], "part": "res100", "porteur": "ligand", "dist": 3.51}, {"type": "pication", "a": [3.854, 67.635, 66.237], "b": [3.4646, 72.4662, 64.55799999999999], "part": "res16", "porteur": "ligand", "dist": 3.57}, {"type": "hydrophobic", "a": [5.006, 65.637, 67.195], "b": [6.75, 62.699, 66.341], "part": "res101", "porteur": "ligand", "dist": 3.15}, {"type": "hydrophobic", "a": [4.105, 64.576, 69.245], "b": [4.228, 65.774, 72.835], "part": "res104", "porteur": "ligand", "dist": 3.79}], "interaction_counts": {"hbond": 0, "ionic": 0, "metal": 0, "pi": 2, "pication": 2, "hydrophobic": 2}, "interaction_style": {"hbond": {"label": "Liaisons hydrogène", "color": "#35c1ff"}, "ionic": {"label": "Ponts salins (ioniques)", "color": "#ffd23f"}, "metal": {"label": "Coordination métallique", "color": "#d0d4dc"}, "pi": {"label": "Empilement π (aromatique)", "color": "#e879f9"}, "pication": {"label": "π-cation", "color": "#ff8a5c"}, "hydrophobic": {"label": "Contacts hydrophobes (van der Waals)", "color": "#8ee06a"}}}}</script>
+<script type="application/json" id="donnees">{"modele": "model.glb", "spec": {"active": true, "ligand": "E20", "ligand_nom": {"fr": "donépézil", "en": "donepezil"}, "pocket_residues": 19, "cutoff": 4.5, "rayon_du_voisinage": 12.5, "cote_de_la_cavite": [-0.4244, -0.1947, 0.8843], "parts": ["ghost", "ligand", "residues", "ligandesp", "pocketesp", "interpi", "interpication", "interhydrophobic"], "residues": [{"part": "res0", "chain": "A", "seq": 66, "icode": "", "aa": "ASN", "dist": 12.53}, {"part": "res1", "chain": "A", "seq": 67, "icode": "", "aa": "CYS", "dist": 12.89}, {"part": "res2", "chain": "A", "seq": 69, "icode": "", "aa": "GLN", "dist": 8.09}, {"part": "res3", "chain": "A", "seq": 70, "icode": "", "aa": "TYR", "dist": 4.04}, {"part": "res4", "chain": "A", "seq": 71, "icode": "", "aa": "VAL", "dist": 7.89}, {"part": "res5", "chain": "A", "seq": 72, "icode": "", "aa": "ASP", "dist": 4.04}, {"part": "res6", "chain": "A", "seq": 73, "icode": "", "aa": "GLU", "dist": 8.3}, {"part": "res7", "chain": "A", "seq": 74, "icode": "", "aa": "GLN", "dist": 6.41}, {"part": "res8", "chain": "A", "seq": 75, "icode": "", "aa": "PHE", "dist": 7.82}, {"part": "res9", "chain": "A", "seq": 76, "icode": "", "aa": "PRO", "dist": 12.1}, {"part": "res10", "chain": "A", "seq": 78, "icode": "", "aa": "PHE", "dist": 9.64}, {"part": "res11", "chain": "A", "seq": 79, "icode": "", "aa": "SER", "dist": 8.89}, {"part": "res12", "chain": "A", "seq": 80, "icode": "", "aa": "GLY", "dist": 5.99}, {"part": "res13", "chain": "A", "seq": 81, "icode": "", "aa": "SER", "dist": 5.7}, {"part": "res14", "chain": "A", "seq": 82, "icode": "", "aa": "GLU", "dist": 7.7}, {"part": "res15", "chain": "A", "seq": 83, "icode": "", "aa": "MET", "dist": 7.13}, {"part": "res16", "chain": "A", "seq": 84, "icode": "", "aa": "TRP", "dist": 3.57}, {"part": "res17", "chain": "A", "seq": 85, "icode": "", "aa": "ASN", "dist": 6.88}, {"part": "res18", "chain": "A", "seq": 86, "icode": "", "aa": "PRO", "dist": 9.38}, {"part": "res19", "chain": "A", "seq": 87, "icode": "", "aa": "ASN", "dist": 11.78}, {"part": "res20", "chain": "A", "seq": 114, "icode": "", "aa": "TRP", "dist": 7.26}, {"part": "res21", "chain": "A", "seq": 115, "icode": "", "aa": "ILE", "dist": 8.37}, {"part": "res22", "chain": "A", "seq": 116, "icode": "", "aa": "TYR", "dist": 6.38}, {"part": "res23", "chain": "A", "seq": 117, "icode": "", "aa": "GLY", "dist": 4.07}, {"part": "res24", "chain": "A", "seq": 118, "icode": "", "aa": "GLY", "dist": 3.86}, {"part": "res25", "chain": "A", "seq": 119, "icode": "", "aa": "GLY", "dist": 5.86}, {"part": "res26", "chain": "A", "seq": 120, "icode": "", "aa": "PHE", "dist": 8.22}, {"part": "res27", "chain": "A", "seq": 121, "icode": "", "aa": "TYR", "dist": 3.3}, {"part": "res28", "chain": "A", "seq": 122, "icode": "", "aa": "SER", "dist": 5.7}, {"part": "res29", "chain": "A", "seq": 123, "icode": "", "aa": "GLY", "dist": 6.11}, {"part": "res30", "chain": "A", "seq": 124, "icode": "", "aa": "SER", "dist": 7.34}, {"part": "res31", "chain": "A", "seq": 125, "icode": "", "aa": "SER", "dist": 10.04}, {"part": "res32", "chain": "A", "seq": 126, "icode": "", "aa": "THR", "dist": 11.43}, {"part": "res33", "chain": "A", "seq": 127, "icode": "", "aa": "LEU", "dist": 6.14}, {"part": "res34", "chain": "A", "seq": 128, "icode": "", "aa": "ASP", "dist": 11.19}, {"part": "res35", "chain": "A", "seq": 129, "icode": "", "aa": "VAL", "dist": 7.96}, {"part": "res36", "chain": "A", "seq": 130, "icode": "", "aa": "TYR", "dist": 4.32}, {"part": "res37", "chain": "A", "seq": 146, "icode": "", "aa": "LEU", "dist": 12.59}, {"part": "res38", "chain": "A", "seq": 147, "icode": "", "aa": "SER", "dist": 13.28}, {"part": "res39", "chain": "A", "seq": 148, "icode": "", "aa": "TYR", "dist": 8.57}, {"part": "res40", "chain": "A", "seq": 150, "icode": "", "aa": "VAL", "dist": 9.89}, {"part": "res41", "chain": "A", "seq": 151, "icode": "", "aa": "GLY", "dist": 12.35}, {"part": "res42", "chain": "A", "seq": 155, "icode": "", "aa": "PHE", "dist": 13.29}, {"part": "res43", "chain": "A", "seq": 173, "icode": "", "aa": "GLN", "dist": 12.81}, {"part": "res44", "chain": "A", "seq": 197, "icode": "", "aa": "PHE", "dist": 11.61}, {"part": "res45", "chain": "A", "seq": 198, "icode": "", "aa": "GLY", "dist": 8.6}, {"part": "res46", "chain": "A", "seq": 199, "icode": "", "aa": "GLU", "dist": 3.1}, {"part": "res47", "chain": "A", "seq": 200, "icode": "", "aa": "SER", "dist": 4.69}, {"part": "res48", "chain": "A", "seq": 201, "icode": "", "aa": "ALA", "dist": 6.34}, {"part": "res49", "chain": "A", "seq": 202, "icode": "", "aa": "GLY", "dist": 7.41}, {"part": "res50", "chain": "A", "seq": 203, "icode": "", "aa": "GLY", "dist": 8.92}, {"part": "res51", "chain": "A", "seq": 204, "icode": "", "aa": "ALA", "dist": 10.66}, {"part": "res52", "chain": "A", "seq": 205, "icode": "", "aa": "SER", "dist": 11.44}, {"part": "res53", "chain": "A", "seq": 206, "icode": "", "aa": "VAL", "dist": 12.96}, {"part": "res54", "chain": "A", "seq": 223, "icode": "", "aa": "ILE", "dist": 13.11}, {"part": "res55", "chain": "A", "seq": 224, "icode": "", "aa": "LEU", "dist": 11.97}, {"part": "res56", "chain": "A", "seq": 225, "icode": "", "aa": "GLN", "dist": 8.15}, {"part": "res57", "chain": "A", "seq": 226, "icode": "", "aa": "SER", "dist": 7.6}, {"part": "res58", "chain": "A", "seq": 227, "icode": "", "aa": "GLY", "dist": 9.81}, {"part": "res59", "chain": "A", "seq": 228, "icode": "", "aa": "SER", "dist": 12.13}, {"part": "res60", "chain": "A", "seq": 231, "icode": "", "aa": "CYS", "dist": 12.5}, {"part": "res61", "chain": "A", "seq": 232, "icode": "", "aa": "PRO", "dist": 11.75}, {"part": "res62", "chain": "A", "seq": 233, "icode": "", "aa": "TRP", "dist": 8.44}, {"part": "res63", "chain": "A", "seq": 234, "icode": "", "aa": "ALA", "dist": 11.39}, {"part": "res64", "chain": "A", "seq": 236, "icode": "", "aa": "VAL", "dist": 12.95}, {"part": "res65", "chain": "A", "seq": 240, "icode": "", "aa": "GLU", "dist": 12.52}, {"part": "res66", "chain": "A", "seq": 243, "icode": "", "aa": "ARG", "dist": 12.52}, {"part": "res67", "chain": "A", "seq": 244, "icode": "", "aa": "ARG", "dist": 9.67}, {"part": "res68", "chain": "A", "seq": 248, "icode": "", "aa": "LEU", "dist": 12.59}, {"part": "res69", "chain": "A", "seq": 251, "icode": "", "aa": "ASN", "dist": 12.11}, {"part": "res70", "chain": "A", "seq": 272, "icode": "", "aa": "GLN", "dist": 11.4}, {"part": "res71", "chain": "A", "seq": 273, "icode": "", "aa": "GLU", "dist": 13.11}, {"part": "res72", "chain": "A", "seq": 274, "icode": "", "aa": "LEU", "dist": 10.91}, {"part": "res73", "chain": "A", "seq": 275, "icode": "", "aa": "ILE", "dist": 8.1}, {"part": "res74", "chain": "A", "seq": 276, "icode": "", "aa": "ASP", "dist": 8.19}, {"part": "res75", "chain": "A", "seq": 277, "icode": "", "aa": "VAL", "dist": 8.81}, {"part": "res76", "chain": "A", "seq": 278, "icode": "", "aa": "GLU", "dist": 7.44}, {"part": "res77", "chain": "A", "seq": 279, "icode": "", "aa": "TRP", "dist": 3.27}, {"part": "res78", "chain": "A", "seq": 280, "icode": "", "aa": "ASN", "dist": 7.26}, {"part": "res79", "chain": "A", "seq": 281, "icode": "", "aa": "VAL", "dist": 9.21}, {"part": "res80", "chain": "A", "seq": 282, "icode": "", "aa": "LEU", "dist": 3.67}, {"part": "res81", "chain": "A", "seq": 283, "icode": "", "aa": "PRO", "dist": 9.29}, {"part": "res82", "chain": "A", "seq": 284, "icode": "", "aa": "PHE", "dist": 6.85}, {"part": "res83", "chain": "A", "seq": 285, "icode": "", "aa": "ASP", "dist": 7.15}, {"part": "res84", "chain": "A", "seq": 286, "icode": "", "aa": "SER", "dist": 3.85}, {"part": "res85", "chain": "A", "seq": 287, "icode": "", "aa": "ILE", "dist": 5.17}, {"part": "res86", "chain": "A", "seq": 288, "icode": "", "aa": "PHE", "dist": 4.0}, {"part": "res87", "chain": "A", "seq": 289, "icode": "", "aa": "ARG", "dist": 3.9}, {"part": "res88", "chain": "A", "seq": 290, "icode": "", "aa": "PHE", "dist": 3.5}, {"part": "res89", "chain": "A", "seq": 291, "icode": "", "aa": "SER", "dist": 7.19}, {"part": "res90", "chain": "A", "seq": 292, "icode": "", "aa": "PHE", "dist": 10.29}, {"part": "res91", "chain": "A", "seq": 293, "icode": "", "aa": "VAL", "dist": 10.63}, {"part": "res92", "chain": "A", "seq": 322, "icode": "", "aa": "GLY", "dist": 12.07}, {"part": "res93", "chain": "A", "seq": 323, "icode": "", "aa": "VAL", "dist": 12.06}, {"part": "res94", "chain": "A", "seq": 324, "icode": "", "aa": "ASN", "dist": 8.23}, {"part": "res95", "chain": "A", "seq": 325, "icode": "", "aa": "LYS", "dist": 12.87}, {"part": "res96", "chain": "A", "seq": 326, "icode": "", "aa": "ASP", "dist": 9.71}, {"part": "res97", "chain": "A", "seq": 327, "icode": "", "aa": "GLU", "dist": 7.37}, {"part": "res98", "chain": "A", "seq": 328, "icode": "", "aa": "GLY", "dist": 7.87}, {"part": "res99", "chain": "A", "seq": 329, "icode": "", "aa": "SER", "dist": 7.5}, {"part": "res100", "chain": "A", "seq": 330, "icode": "", "aa": "PHE", "dist": 3.51}, {"part": "res101", "chain": "A", "seq": 331, "icode": "", "aa": "PHE", "dist": 3.15}, {"part": "res102", "chain": "A", "seq": 332, "icode": "", "aa": "LEU", "dist": 6.91}, {"part": "res103", "chain": "A", "seq": 333, "icode": "", "aa": "LEU", "dist": 6.99}, {"part": "res104", "chain": "A", "seq": 334, "icode": "", "aa": "TYR", "dist": 3.79}, {"part": "res105", "chain": "A", "seq": 335, "icode": "", "aa": "GLY", "dist": 6.64}, {"part": "res106", "chain": "A", "seq": 336, "icode": "", "aa": "ALA", "dist": 8.83}, {"part": "res107", "chain": "A", "seq": 337, "icode": "", "aa": "PRO", "dist": 11.7}, {"part": "res108", "chain": "A", "seq": 339, "icode": "", "aa": "PHE", "dist": 11.35}, {"part": "res109", "chain": "A", "seq": 340, "icode": "", "aa": "SER", "dist": 12.66}, {"part": "res110", "chain": "A", "seq": 341, "icode": "", "aa": "LYS", "dist": 11.13}, {"part": "res111", "chain": "A", "seq": 354, "icode": "", "aa": "SER", "dist": 12.69}, {"part": "res112", "chain": "A", "seq": 355, "icode": "", "aa": "GLY", "dist": 12.18}, {"part": "res113", "chain": "A", "seq": 357, "icode": "", "aa": "LYS", "dist": 11.61}, {"part": "res114", "chain": "A", "seq": 358, "icode": "", "aa": "LEU", "dist": 8.59}, {"part": "res115", "chain": "A", "seq": 359, "icode": "", "aa": "SER", "dist": 10.53}, {"part": "res116", "chain": "A", "seq": 360, "icode": "", "aa": "VAL", "dist": 12.07}, {"part": "res117", "chain": "A", "seq": 361, "icode": "", "aa": "PRO", "dist": 9.98}, {"part": "res118", "chain": "A", "seq": 391, "icode": "", "aa": "LEU", "dist": 12.75}, {"part": "res119", "chain": "A", "seq": 392, "icode": "", "aa": "ASP", "dist": 11.58}, {"part": "res120", "chain": "A", "seq": 395, "icode": "", "aa": "VAL", "dist": 8.21}, {"part": "res121", "chain": "A", "seq": 396, "icode": "", "aa": "GLY", "dist": 11.53}, {"part": "res122", "chain": "A", "seq": 398, "icode": "", "aa": "HIS", "dist": 11.93}, {"part": "res123", "chain": "A", "seq": 399, "icode": "", "aa": "ASN", "dist": 8.86}, {"part": "res124", "chain": "A", "seq": 400, "icode": "", "aa": "VAL", "dist": 9.54}, {"part": "res125", "chain": "A", "seq": 421, "icode": "", "aa": "TYR", "dist": 11.63}, {"part": "res126", "chain": "A", "seq": 423, "icode": "", "aa": "PHE", "dist": 12.09}, {"part": "res127", "chain": "A", "seq": 430, "icode": "", "aa": "LEU", "dist": 10.52}, {"part": "res128", "chain": "A", "seq": 431, "icode": "", "aa": "VAL", "dist": 11.41}, {"part": "res129", "chain": "A", "seq": 432, "icode": "", "aa": "TRP", "dist": 6.34}, {"part": "res130", "chain": "A", "seq": 433, "icode": "", "aa": "PRO", "dist": 12.25}, {"part": "res131", "chain": "A", "seq": 435, "icode": "", "aa": "TRP", "dist": 10.8}, {"part": "res132", "chain": "A", "seq": 436, "icode": "", "aa": "MET", "dist": 7.78}, {"part": "res133", "chain": "A", "seq": 437, "icode": "", "aa": "GLY", "dist": 12.1}, {"part": "res134", "chain": "A", "seq": 438, "icode": "", "aa": "VAL", "dist": 10.42}, {"part": "res135", "chain": "A", "seq": 439, "icode": "", "aa": "ILE", "dist": 6.75}, {"part": "res136", "chain": "A", "seq": 440, "icode": "", "aa": "HIS", "dist": 3.7}, {"part": "res137", "chain": "A", "seq": 441, "icode": "", "aa": "GLY", "dist": 4.19}, {"part": "res138", "chain": "A", "seq": 442, "icode": "", "aa": "TYR", "dist": 6.04}, {"part": "res139", "chain": "A", "seq": 443, "icode": "", "aa": "GLU", "dist": 7.26}, {"part": "res140", "chain": "A", "seq": 444, "icode": "", "aa": "ILE", "dist": 4.98}, {"part": "res141", "chain": "A", "seq": 445, "icode": "", "aa": "GLU", "dist": 9.82}, {"part": "res142", "chain": "A", "seq": 446, "icode": "", "aa": "PHE", "dist": 12.29}, {"part": "res143", "chain": "A", "seq": 447, "icode": "", "aa": "VAL", "dist": 12.13}, {"part": "res144", "chain": "A", "seq": 448, "icode": "", "aa": "PHE", "dist": 10.58}], "partners": [], "labels": [{"part": "res16", "chain": "A", "seq": 84, "icode": "", "aa": "TRP", "name": "Trp 84", "pos": [-0.12, 72.702, 64.142]}, {"part": "res77", "chain": "A", "seq": 279, "icode": "", "aa": "TRP", "name": "Trp 279", "pos": [-4.158, 55.604, 70.665]}, {"part": "res100", "chain": "A", "seq": 330, "icode": "", "aa": "PHE", "name": "Phe 330", "pos": [9.385, 66.885, 69.715]}, {"part": "res101", "chain": "A", "seq": 331, "icode": "", "aa": "PHE", "name": "Phe 331", "pos": [8.565, 63.248, 70.475]}, {"part": "res104", "chain": "A", "seq": 334, "icode": "", "aa": "TYR", "name": "Tyr 334", "pos": [5.496, 64.337, 74.512]}], "charges": {"res5": [[0.413, 68.884, 70.596, -1, 0.43]], "res6": [[-8.906, 70.729, 74.215, -1, 0.43]], "res14": [[-4.173, 76.235, 72.268, -1, 0.43]], "res34": [[-1.582, 82.451, 60.864, -1, 0.43]], "res46": [[8.232, 67.95, 59.561, -1, 0.43]], "res65": [[0.246, 46.729, 65.339, -1, 0.43]], "res66": [[-2.997, 46.373, 68.786, 1, 0.43]], "res67": [[1.419, 49.728, 64.662, 1, 0.43]], "res71": [[-20.457, 58.176, 69.205, -1, 0.43]], "res74": [[-13.867, 61.072, 72.899, -1, 0.43]], "res76": [[-4.858, 58.842, 65.724, -1, 0.43]], "res83": [[5.578, 52.403, 78.029, -1, 0.43]], "res87": [[9.736, 52.501, 65.56, 1, 0.43]], "res95": [[22.47, 69.127, 66.928, 1, 0.43]], "res96": [[18.841, 70.374, 67.223, -1, 0.43]], "res97": [[14.202, 65.779, 60.11, -1, 0.43]], "res110": [[6.098, 76.335, 77.676, 1, 0.43]], "res113": [[12.252, 46.453, 77.085, 1, 0.43]], "res119": [[16.961, 66.713, 70.323, -1, 0.43]], "res139": [[10.381, 70.768, 56.873, -1, 0.43]], "res141": [[10.603, 79.376, 62.124, -1, 0.43]], "ligand": [[3.854, 67.635, 66.237, 1, 0.43]]}, "interactions": [{"type": "pi", "a": [1.2475, 61.38433333333334, 70.75866666666666], "b": [-1.9193333333333331, 59.370000000000005, 69.07016666666667], "porteur": "ligand", "part": "res77", "dist": 3.27}, {"type": "pi", "a": [4.173666666666667, 68.63516666666668, 62.58633333333333], "b": [4.181, 72.51633333333334, 62.52349999999999], "porteur": "ligand", "part": "res16", "dist": 3.57}, {"type": "pication", "a": [3.854, 67.635, 66.237], "b": [7.018833333333333, 69.38516666666668, 68.083], "porteur": "ligand", "part": "res100", "dist": 3.51}, {"type": "hydrophobic", "a": [5.006, 65.637, 67.195], "b": [6.75, 62.699, 66.341], "porteur": "ligand", "part": "res101", "dist": 3.15}, {"type": "hydrophobic", "a": [4.105, 64.576, 69.245], "b": [4.228, 65.774, 72.835], "porteur": "ligand", "part": "res104", "dist": 3.79}], "interaction_counts": {"hbond": 0, "ionic": 0, "metal": 0, "pi": 2, "pication": 1, "hydrophobic": 2}, "interaction_style": {"hbond": {"label": "Liaisons hydrogène", "color": "#35c1ff"}, "ionic": {"label": "Ponts salins (ioniques)", "color": "#ffd23f"}, "metal": {"label": "Coordination métallique", "color": "#d0d4dc"}, "pi": {"label": "Empilement π (aromatique)", "color": "#e879f9"}, "pication": {"label": "π-cation", "color": "#ff8a5c"}, "hydrophobic": {"label": "Contacts de van der Waals", "color": "#8ee06a"}}}}</script>
 <script type="module">
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
@@ -253,6 +254,66 @@ function nomBrut(o, gltf) {
   const noeud = parser.json.nodes[assoc.nodes];
   return noeud && typeof noeud.name === 'string' ? noeud.name : null;
 }
+const TAILLE_DU_SIGNE = 0.8;                    // Å : le diamètre du rond
+const AVANCE_DU_SIGNE = 1.5;                    // Å : vers l'œil, devant les atomes liés au sien
+const COULEUR_DU_SIGNE = { positif: '#1547c0', negatif: '#c01818' };
+
+// Le rond et son signe. Les barres sont dessinées, pas écrites : centrées quelle que soit la police.
+function matiereDuSigne(q) {
+  const toile = document.createElement('canvas');
+  toile.width = toile.height = 128;
+  const c = toile.getContext('2d'), couleur = q > 0 ? COULEUR_DU_SIGNE.positif : COULEUR_DU_SIGNE.negatif;
+  c.fillStyle = '#ffffff'; c.strokeStyle = couleur; c.lineWidth = 12;
+  c.beginPath(); c.arc(64, 64, 57, 0, 2 * Math.PI); c.fill(); c.stroke();
+  c.fillStyle = couleur;
+  const seul = Math.abs(q) === 1, x = seul ? 64 : 88, bras = seul ? 32 : 19, demi = seul ? 8 : 6;
+  c.fillRect(x - bras, 64 - demi, 2 * bras, 2 * demi);
+  if (q > 0) c.fillRect(x - demi, 64 - bras, 2 * demi, 2 * bras);
+  if (!seul) {
+    c.font = '700 72px system-ui, -apple-system, Segoe UI, Roboto, sans-serif';
+    c.textAlign = 'center'; c.textBaseline = 'middle';
+    c.fillText(String(Math.abs(q)), 42, 68);
+  }
+  const carte = new THREE.CanvasTexture(toile);
+  carte.colorSpace = THREE.SRGBColorSpace;
+  const m = new THREE.PointsMaterial({ map: carte, alphaTest: 0.5, toneMapped: false,
+    size: TAILLE_DU_SIGNE / Math.tan(camera.fov * Math.PI / 360) });
+  m.onBeforeCompile = (shader) => {
+    shader.vertexShader = 'attribute float rayon;\n' + shader.vertexShader
+      .replace('#include <project_vertex>', '#include <project_vertex>\n'
+        + 'mvPosition.xyz += vec3( vec2( 0.7071 * ( rayon + ' + (TAILLE_DU_SIGNE / 2).toFixed(3) + ' ) ), '
+        + AVANCE_DU_SIGNE.toFixed(3) + ' );\n'
+        + 'gl_Position = projectionMatrix * mvPosition;');
+  };
+  m.customProgramCacheKey = () => 'feschlab3d-charges';
+  return m;
+}
+
+// { calque: [Points, …] } — `charges` : { calque: [[x, y, z, charge, rayon de la bille], …] }, celles du sidecar.
+// Une charge illisible n'est pas dessinée. Les signes sont posés sous `racine`, dont ils suivent l'orientation.
+function poserLesCharges(racine, charges) {
+  const poses = Object.create(null), matieres = new Map();
+  for (const calque of Object.keys(charges || {})) {
+    const parCharge = new Map();
+    for (const e of charges[calque]) {
+      if (!Array.isArray(e) || e.length !== 5 || !e.every(Number.isFinite)
+          || !e[3] || !Number.isInteger(e[3])) continue;
+      if (!parCharge.has(e[3])) parCharge.set(e[3], []);
+      parCharge.get(e[3]).push(e);
+    }
+    if (!parCharge.size) continue;
+    poses[calque] = [...parCharge].map(([q, liste]) => {
+      if (!matieres.has(q)) matieres.set(q, matiereDuSigne(q));
+      const g = new THREE.BufferGeometry();
+      g.setAttribute('position', new THREE.Float32BufferAttribute(liste.flatMap(e => e.slice(0, 3)), 3));
+      g.setAttribute('rayon', new THREE.Float32BufferAttribute(liste.map(e => e[4]), 1));
+      const signes = new THREE.Points(g, matieres.get(q));
+      racine.add(signes);
+      return signes;
+    });
+  }
+  return poses;
+}
 
 // L'adresse du modèle et son sidecar viennent du bloc de données : des DONNÉES, jamais du code.
 // Lues SANS HÉRITAGE (`_en_bloc_de_donnees`) : chaque objet du bloc est sans prototype, si bien
@@ -260,6 +321,33 @@ function nomBrut(o, gltf) {
 const DONNEES = JSON.parse(document.getElementById('donnees').textContent, (cle, v) =>
   (v && typeof v === 'object' && !Array.isArray(v)) ? Object.assign(Object.create(null), v) : v);
 const SPEC = DONNEES.spec;
+
+// UN ZERO NE TIENT PAS LIEU D'ABSENCE, ET CETTE PAGE PART AVEC L'ELEVE.
+// `SPEC.pocket_residues || 0` rendait « 0 résidu de poche » dans QUATRE cas qui ne
+// disent pas la meme chose : cle absente, valeur nulle, valeur illisible, et zero
+// ecrit expres. Le meme defaut vivait sur le rayon, ou `.toFixed` aurait en plus leve
+// sur une chaine et casse le script entier. Ici, ce qui n'est pas un nombre fini se
+// DIT ; un zero ecrit expres reste un zero.
+// (Le `|| 0` de la ligne ~1026 reste : il compte des interactions reellement listees,
+//  et zero y veut dire zero.)
+const nRes = Number.isFinite(SPEC.pocket_residues) ? SPEC.pocket_residues : null;
+const rayon = Number.isFinite(SPEC.cutoff) ? SPEC.cutoff : null;
+// LE BANDEAU, pour un élève : le ligand par son nom, son code de la PDB entre parenthèses ; qu'il est un
+// modèle quand le cristal ne le montre pas ; la poche ; une protéine mutée près de lui. Un champ que le
+// fichier n'a pas — un modèle d'avant — ne dit rien. Relu le 23/12 : « Ligand ACH - 14 residus de poche
+// (rayon 4.5 A) ». Il s'écrit avant que la scène ne se mesure : sur un téléphone, il passe à la ligne et
+// grandit l'en-tête.
+const nomDuLigand = SPEC.ligand_nom && SPEC.ligand_nom.fr;
+const li = SPEC.ligand ? [
+  'Ligand : ' + (nomDuLigand ? nomDuLigand + ' (' + SPEC.ligand + ')' : SPEC.ligand),
+  ...(SPEC.ligand_modelise === true ? ['modèle placé par les auteurs : le cristal ne le montre pas'] : []),
+  (nRes === null
+      ? 'le fichier n\'indique pas le nombre de résidus de poche'
+      : nRes + ' résidu' + (nRes <= 1 ? '' : 's') + ' de poche')             // le pluriel commence à deux
+    + (rayon === null ? ' (rayon non indiqué)' : ' (rayon ' + rayon.toFixed(1).replace('.', ',') + '\u00a0Å)'),
+  ...((SPEC.mutations || []).length ? ['protéine mutée : ' + SPEC.mutations.join(', ')] : []),
+].join(' · ') : '';
+document.getElementById('ligInfo').textContent = li;
 
 const stage = document.getElementById('stage');
 const renderer = new THREE.WebGLRenderer({ antialias: true });
@@ -376,7 +464,8 @@ function titreDuPartenaire(partners) {
   const morceaux = (partners || []).map(p => {
     const chaines = (p.chains || []).map(String);
     const quoi = (chaines.length === 1 ? 'chaîne ' : 'chaînes ') + chaines.join(', ');
-    return p.name ? p.name + ' (' + quoi + ')' : quoi;
+    const nom = p.sous_unite === true ? p.name + ', une autre sous-unité' : p.name;
+    return nom ? nom + ' (' + quoi + ')' : quoi;
   });
   return 'Partenaire macromoléculaire — ' + morceaux.join(' ; ');
 }
@@ -399,8 +488,9 @@ function monterLePartenaire() {
 //     texte_de_l_etiquette, etiquette_visible, metal_mesure et etiquettes_lisibles : une case
 //     « Noms » (PART_DES_NOMS), chaque étiquette suit ce qu'elle nomme, par la règle des parts
 //     (`montre`), et seules les lisibles se dessinent (`placerLesEtiquettes`). ---
-const PART_DES_NOMS = 'noms';
+const PART_DES_NOMS = 'noms', PART_DES_CHARGES = 'charges';
 const etiquettes = [];                    // [{ e, el, ancre, visible, taille }]
+let charges = Object.create(null);        // part -> les signes de ses charges (`poserLesCharges`)
 function longueurEnClair(longueur, langue) {
   const texte = Number(longueur).toFixed(1);
   return (langue === 'en' ? texte : texte.replace('.', ',')) + ' Å';
@@ -418,21 +508,28 @@ function etiquetteVisible(e, montre) {
   }
   return montre(part);
 }
-// La section « Étiquettes », sa case « Noms » (cochée, comme au Viewer) et une étiquette par entrée
-// du sidecar — posées seulement quand il en porte. Le texte est écrit dans la langue de la page
-// (`lang` du document), en TEXTE (les noms viennent du fichier).
-function monterLesNoms() {
-  const liste = (SPEC.labels || []).filter(e => Array.isArray(e.pos) && e.pos.length === 3);
-  if (!liste.length) return;
+// Une case de la section « Étiquettes », cochée, comme au Viewer ; la première pose la section.
+function caseDesEtiquettes(id, texte) {
   const ici = document.getElementById('nomsIci');
-  const sec = document.createElement('div'); sec.className = 'sec'; sec.textContent = 'Étiquettes';
+  if (!ici.children.length) {
+    const sec = document.createElement('div'); sec.className = 'sec'; sec.textContent = 'Étiquettes';
+    ici.appendChild(sec);
+  }
   const row = document.createElement('label'); row.className = 'row sub';
-  const cb = document.createElement('input'); cb.type = 'checkbox'; cb.id = PART_DES_NOMS;
+  const cb = document.createElement('input'); cb.type = 'checkbox'; cb.id = id;
   cb.checked = true;
   cb.addEventListener('change', applyVisibility);
   row.appendChild(cb);
-  row.appendChild(document.createTextNode(' Noms'));
-  ici.appendChild(sec); ici.appendChild(row);
+  row.appendChild(document.createTextNode(' ' + texte));
+  ici.appendChild(row);
+}
+// La case « Noms » et une étiquette par entrée du sidecar — posées seulement quand il en porte. Le
+// texte est écrit dans la langue de la page (`lang` du document), en TEXTE (les noms viennent du
+// fichier).
+function monterLesNoms() {
+  const liste = (SPEC.labels || []).filter(e => Array.isArray(e.pos) && e.pos.length === 3);
+  if (!liste.length) return;
+  caseDesEtiquettes(PART_DES_NOMS, 'Noms');
   const calque = document.getElementById('etiquettes');
   const langue = document.documentElement.lang;
   for (const e of liste) {
@@ -647,6 +744,9 @@ function applyVisibility() {
   }
   // Une étiquette suit la case « Noms » et ce qu'elle nomme ; `placerLesEtiquettes` la dessine.
   for (const t of etiquettes) t.visible = etiquetteVisible(t.e, montre);
+  // Un signe suit la case « Charges formelles » et la part de son atome.
+  for (const part of Object.keys(charges))
+    for (const s of charges[part]) s.visible = casesDeLaPage(PART_DES_CHARGES) && montre(part);
   refreshInteractionCounts(radius, montre);
   const rc = document.getElementById('resCount');
   if (rc) rc.textContent = showRes
@@ -695,13 +795,15 @@ loader.load(DONNEES.modele, (gltf) => {
   monterLesNoms();
   initPocket();
   fit(root, cadres);
+  charges = poserLesCharges(root, SPEC.charges);          // après le cadrage, qui est celui des atomes
+  if (Object.keys(charges).length) caseDesEtiquettes(PART_DES_CHARGES, 'Charges formelles');
   setEspOpacity(document.getElementById('opacity').value / 100);
   applyVisibility();
   document.getElementById('loading').remove();
 }, (xhr) => {
   if (xhr && xhr.lengthComputable) {
     const mb = (xhr.loaded / 1048576).toFixed(1), tot = (xhr.total / 1048576).toFixed(1);
-    document.getElementById('loading').textContent = `Chargement... ${mb}/${tot} Mo`;
+    document.getElementById('loading').textContent = `Chargement… ${mb}/${tot} Mo`.replaceAll('.', ',');
   }
 }, (err) => {
   const el = document.getElementById('loading');
@@ -798,7 +900,7 @@ function initPocket() {
   // expres est fini, donc il passe : le curseur va a 0 et se cale sur son minimum.
   const def = Number.isFinite(SPEC.cutoff) ? SPEC.cutoff : 4.5;
   radius.value = String(def);
-  val.textContent = Number(radius.value).toFixed(1);
+  val.textContent = Number(radius.value).toFixed(1).replace('.', ',');
 }
 
 // LA BORNE HAUTE DU CURSEUR (réplique de model.borne_du_perimetre) : le rayon jusqu'où le
@@ -821,30 +923,9 @@ function borneDuPerimetre(dist, rayonDuVoisinage) {
   if (cb) cb.addEventListener('change', applyVisibility);
 });
 document.getElementById('radius').addEventListener('input', e => {
-  document.getElementById('radiusVal').textContent = parseFloat(e.target.value).toFixed(1);
+  document.getElementById('radiusVal').textContent = parseFloat(e.target.value).toFixed(1).replace('.', ',');
   applyVisibility();
 });
-
-// UN ZERO NE TIENT PAS LIEU D'ABSENCE, ET CETTE PAGE PART AVEC L'ELEVE.
-// `SPEC.pocket_residues || 0` rendait « 0 residus de poche » dans QUATRE cas qui ne
-// disent pas la meme chose : cle absente, valeur nulle, valeur illisible, et zero
-// ecrit expres. Le meme defaut vivait sur le rayon, ou `.toFixed` aurait en plus leve
-// sur une chaine et casse le script entier. Ici, ce qui n'est pas un nombre fini se
-// DIT ; un zero ecrit expres reste un zero.
-// (Le `|| 0` de la ligne ~1026 reste : il compte des interactions reellement listees,
-//  et zero y veut dire zero.)
-const nRes = Number.isFinite(SPEC.pocket_residues) ? SPEC.pocket_residues : null;
-const rayon = Number.isFinite(SPEC.cutoff) ? SPEC.cutoff : null;
-const li = SPEC.ligand
-  ? 'Ligand ' + SPEC.ligand
-    + (nRes === null
-        ? ' - le fichier n\'indique pas le nombre de residus de poche'
-        : ' - ' + nRes + ' residu' + (nRes <= 1 ? '' : 's') + ' de poche')   // le pluriel commence a deux
-    + (rayon === null
-        ? ' (rayon non indique)'
-        : ' (rayon ' + rayon.toFixed(1) + ' A)')
-  : '';
-document.getElementById('ligInfo').textContent = li;
 
 document.getElementById('rot').addEventListener('change', e => controls.autoRotate = e.target.checked);
 document.getElementById('speed').addEventListener('input', e => controls.autoRotateSpeed = e.target.value / 10);
